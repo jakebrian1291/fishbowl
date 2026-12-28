@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fishbowl</title>
+<meta name="description" content="The party guessing game. One lobby, two teams, three rounds.">
+<meta name="theme-color" content="#0d5c66">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Fishbowl">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icon.png">
+<link rel="apple-touch-icon" href="/icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;900&display=swap">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<canvas id="sea" aria-hidden="true" hidden></canvas>
+<canvas id="tank" aria-hidden="true" hidden></canvas>
+<main id="app"></main>
+<div id="desk" role="dialog" aria-label="Override" hidden></div>
+<div id="tools" hidden><button id="fix" type="button" class="quiet" hidden>Override</button><button id="tv" type="button" class="quiet">TV mode</button><button id="sound" type="button" class="quiet">Turn on sound</button></div>
+<div id="said" aria-hidden="true"></div>
+<div id="wave" aria-hidden="true" hidden><canvas></canvas><div><p></p><h1></h1><h2></h2></div></div>
+<div id="offline" role="status" hidden>Reconnecting…</div>
+<div id="toast" role="alert" hidden></div>
+<script type="module" src="/app.js"></script>
+</body>
+</html>
